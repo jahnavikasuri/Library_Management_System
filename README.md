@@ -15,3 +15,4 @@ A simple Python console-based Library Management System.
 3. Run:
 ```bash
 python library.py
+![Library Management Screenshot](screenshot.png)
